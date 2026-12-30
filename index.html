@@ -291,6 +291,12 @@ footer :focus-visible,.dark :focus-visible{outline-color:#fff}
   .card{aspect-ratio:342/250}
   .card div{padding:22px 24px}
   .card h3{font-size:24px}
+  /* 휴대폰: 주소창이 보이는 높이(svh)에 맞춰 원칙 다섯 개를 한 화면에. 설명 글자는 14px 이상 */
+  .about{--y:clamp(5px,calc(3.4svh - 16px),14px);padding-top:clamp(12px,calc(9svh - 46px),40px)}
+  .about h2{margin-bottom:clamp(6px,calc(3svh - 13px),16px);font-size:clamp(23px,calc(2svh + 10px),28px)}
+  .about .wrap>:first-child li{padding-left:14px;font-size:clamp(14px,min(1.15svh + 7.6px,4.2vw),16.5px);line-height:1.45}
+  .about .wrap>:first-child li strong{font-size:clamp(16px,min(1.15svh + 9.6px,4.8vw),18.5px)}
+  .about li::before{top:calc(var(--y) + 2px);height:20px}
   .panel{height:470px}.tiles{padding:16px;gap:10px}
   .two>div{padding:28px 24px 18px}
   .shots{grid-template-columns:1fr 1fr;gap:18px 12px}
