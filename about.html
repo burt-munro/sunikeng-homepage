@@ -97,17 +97,8 @@ html{scroll-padding-top:calc(var(--head) + 61px)}
 .colors b{color:var(--ink);font-size:20px;font-weight:750}
 .colors span{margin-left:10px;font-variant-numeric:tabular-nums}
 .colors p{margin-top:6px}
-.down{display:grid;grid-template-columns:1fr 1fr;gap:18px}
-.down li{padding:18px 18px 24px;border-radius:22px;background:#fff}
-.shot{display:grid;place-items:center;height:190px;border:1px solid var(--line);border-radius:14px;background:#fff}
-.shot svg{width:min(240px,70%);aspect-ratio:1066/410;fill:#2e2a78}
-.shot.inv{border-color:#2e2a78;background:#2e2a78}
-.shot.inv svg{fill:#fff}
-.down p{margin:18px 6px 16px}
-.down p b{display:block;color:var(--ink);font-size:19px;font-weight:750}
-.get{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.get .btn{min-height:52px;padding:0 10px;font-size:17px;white-space:nowrap}
-.tip{margin-top:16px;font-size:16px}
+.get{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.get .btn{min-height:44px;padding:0 16px;font-size:16px;white-space:nowrap}
 .rules{border-top:3px solid var(--blue)}
 .rules li{display:grid;grid-template-columns:1fr 1.5fr;gap:8px clamp(32px,5vw,72px);padding:28px 0;border-bottom:1px solid var(--line)}
 .rules p{margin:0;max-width:40em}
@@ -143,6 +134,24 @@ html{scroll-padding-top:calc(var(--head) + 61px)}
 .tel a{text-decoration:none}
 .tel a:hover{text-decoration:underline}
 [hidden]{display:none!important}
+/* 넓은 화면: 왼쪽 지도, 오른쪽 전환 버튼·주소·연락처. 화면 높이에 맞춰 한 화면에 들어오게 함 */
+@media (min-width:941px){
+  .way{padding-top:clamp(18px,calc(17vh - 92px),104px)}
+  .js .way .body{display:grid;grid-template-columns:1.15fr 1fr;grid-template-rows:auto auto 1fr;gap:clamp(12px,2vh,20px) clamp(28px,3.6vw,56px);margin-top:clamp(16px,3.4vh,44px)}
+  .js .tabs,.js .tel{grid-column:2;position:relative;z-index:1}
+  .js .tabs{grid-row:1;max-width:none;margin:0}
+  .js .tabs button{min-height:46px}
+  .js .place{grid-column:1/-1;grid-row:1/4;display:grid;grid-template-columns:subgrid;grid-template-rows:subgrid}
+  .js .map{grid-column:1;grid-row:1/4;height:auto}
+  .js .where{grid-column:2;grid-row:2;display:block;padding:0}
+  .js .addr{font-size:clamp(19px,1.6vw,24px)}
+  .js .maps{flex-wrap:wrap;margin-top:12px}
+  .js .maps .btn{flex:1 1 200px;min-height:44px;padding:0 10px;font-size:16px}
+  .js .tel{grid-row:3;align-self:start;padding:4px 24px}
+  .js .tel div{padding:clamp(5px,calc(3.6vh - 18px),15px) 0;line-height:1.5}
+  .way .big{margin-top:clamp(6px,calc(4vh - 20px),16px);font-size:clamp(30px,3vw,46px)}
+  .way .big b{display:inline}
+}
 
 /* 바닥글 */
 footer{background:var(--blue);color:#dce6f8;padding:54px 0 40px;font-size:16px}
@@ -194,9 +203,6 @@ footer :focus-visible,.dark :focus-visible{outline-color:#fff}
   .colors span{display:block;margin-left:0;font-size:16px}
   .map{border-radius:14px}
   .maps{flex-direction:column}
-  .down{grid-template-columns:1fr}
-  .shot{height:150px}
-  .get .btn{font-size:16px}
   .where{padding:24px 0}
   .tel{padding:4px 20px}
   .tel div{grid-template-columns:5.5em 1fr}
@@ -262,15 +268,10 @@ footer :focus-visible,.dark :focus-visible{outline-color:#fff}
       <ul class="shape">
         <li><h3>곧게 선 굵은 글자</h3><p>제자리에 단단히 서 있는 구조물을 나타냅니다.</p></li>
         <li><h3>글자를 가로지르는 곡선</h3><p>왼쪽 아래에서 오른쪽 위로 다섯 글자를 지나는 선은 다리의 곡선을 닮았습니다. 시설물을 한쪽 끝에서 다른 쪽 끝까지 살피는 눈길을 뜻합니다.</p></li>
-        <li><h3>크게 시작하는 S</h3><p>선익(SUNIK)의 첫 글자이자 안전(Safety)의 첫 글자입니다. 안전을 맨 앞에 둔다는 뜻입니다.</p></li>
+        <li><h3>크게 시작하는 S</h3><p>선익(SUNIK)의 첫 글자이자 안전(Safety)의 첫 글자입니다. 안전을 맨 앞에 둔다는 뜻입니다.</p>
+          <div class="get"><a class="btn line" href="logo/sunik-logo-navy.png" download="선익_로고.png">로고 PNG 다운로드</a><a class="btn line" href="logo/sunik-logo-navy.svg" download="선익_로고.svg">로고 SVG 다운로드</a></div></li>
       </ul>
     </div>
-    <h3 class="sub up">로고 다운로드</h3>
-    <ul class="down up">
-      <li><div class="shot "><svg aria-hidden="true"><use href="#sunik"/></svg></div><p><b>남보라 로고</b>밝은 바탕에 쓰는 로고</p><div class="get"><a class="btn" href="logo/sunik-logo-navy.png" download="선익_로고_남보라.png" aria-label="남보라 로고 PNG 다운로드">PNG 다운로드</a><a class="btn line" href="logo/sunik-logo-navy.svg" download="선익_로고_남보라.svg" aria-label="남보라 로고 SVG 다운로드">SVG 다운로드</a></div></li>
-      <li><div class="shot inv"><svg aria-hidden="true"><use href="#sunik"/></svg></div><p><b>흰색 로고</b>남보라처럼 어두운 바탕에 쓰는 로고</p><div class="get"><a class="btn" href="logo/sunik-logo-white.png" download="선익_로고_흰색.png" aria-label="흰색 로고 PNG 다운로드">PNG 다운로드</a><a class="btn line" href="logo/sunik-logo-white.svg" download="선익_로고_흰색.svg" aria-label="흰색 로고 SVG 다운로드">SVG 다운로드</a></div></li>
-    </ul>
-    <p class="tip up">PNG는 바탕이 투명한 큰 그림(가로 3198픽셀)입니다. SVG는 크기를 늘려도 깨지지 않아 인쇄물과 간판에 알맞습니다.</p>
     <h3 class="sub up">색상</h3>
     <ul class="colors up">
       <li><i style="--c:#2e2a78"></i><b>남보라</b> <span>#2E2A78</span><p>로고 글자의 색입니다. 신중하게 판단하는 태도를 뜻합니다.</p></li>
@@ -374,7 +375,15 @@ function fromHash(){
 }
 pick(tabs[0]);fromHash();
 addEventListener('hashchange',fromHash);
-addEventListener('load',fromHash);
+/* 글꼴과 사진이 늦게 떠서 밀린 자리를 바로잡음. 이미 움직였으면 그대로 둠 */
+let moved=/reload|back_forward/.test(performance.getEntriesByType('navigation')[0]?.type);
+for(const k of['wheel','touchstart','pointerdown','keydown'])addEventListener(k,()=>moved=true,{once:true,passive:true});
+function settle(){
+  if(moved||!location.hash)return;
+  const e=document.querySelector(location.hash.replace(/^#p-(head|branch)$/,'#location'));
+  if(e)e.scrollIntoView({behavior:'instant'});
+}
+addEventListener('load',settle);document.fonts.ready.then(settle);
 
 /* 지금 보고 있는 곳을 하위 메뉴에 표시 */
 const jumps=[...document.querySelectorAll('.jump a')],parts=jumps.map(x=>document.querySelector(x.hash));

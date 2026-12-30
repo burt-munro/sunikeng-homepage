@@ -122,16 +122,15 @@ h1 span{display:block;color:var(--leaf)}
 .tasks p{margin-top:6px}
 
 /* 회사소개 */
-.about{background:var(--navy);color:#c3cde0}
-.about .wrap{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(40px,7vw,110px);align-items:center}
-.about h2{color:#fff}
-.about .lead{margin:24px 0 40px;max-width:33em}
-.about h3{margin-bottom:18px;color:#fff}
-.about li{border-top:1px solid #ffffff21;padding:22px 0 22px 20px;position:relative}
+/* 고정 머리말 아래 한 화면에 원칙 다섯 개가 다 보이도록 화면 높이에 맞춰 간격을 조절 */
+.about{background:var(--navy);color:#c3cde0;--y:clamp(9px,calc(4.2vh - 18px),22px);padding-top:clamp(24px,calc(16vh - 80px),110px)}
+.about .wrap{display:grid;grid-template-columns:1.45fr 1fr;gap:clamp(40px,7vw,96px) clamp(40px,4.6vw,72px)}
+.about h2{margin-bottom:clamp(12px,2.2vh,24px);color:#fff;font-size:clamp(28px,2.5vw,36px)}
+.about li{border-top:1px solid #ffffff21;padding:var(--y) 0 var(--y) 20px;position:relative;line-height:1.5}
 .about li:last-child{border-bottom:1px solid #ffffff21}
-.about li::before{content:"";position:absolute;left:0;top:26px;height:22px;width:4px;background:var(--leaf)}
+.about li::before{content:"";position:absolute;left:0;top:calc(var(--y) + 4px);height:22px;width:4px;background:var(--leaf)}
 .about li strong{display:block;color:#fff;font-size:19px;font-weight:700}
-.panel{position:relative;align-self:center;border-radius:22px;overflow:hidden;height:620px;display:flex;align-items:end}
+.panel{position:relative;border-radius:22px;overflow:hidden;display:flex;align-items:end}
 .panel img{position:absolute;inset:0;object-position:12% 50%}
 .tiles{position:relative;width:100%;display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:26px}
 .tile{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;padding:20px 12px;border-radius:14px;background:#0e1a35eb;color:#e6ecf7;font-size:16px;line-height:1.6;text-align:center;text-decoration:none;transition:background .2s}
@@ -261,6 +260,7 @@ footer :focus-visible,.dark :focus-visible{outline-color:#fff}
   .tasks li:nth-child(odd){padding-left:0;border-left:0}
   .tasks li:nth-child(n+3){margin-top:22px;border-top:1px solid var(--line)}
   .about .wrap,.contact .wrap{grid-template-columns:1fr}
+  .panel{height:520px}
 }
 @media (max-width:940px){
   :root{--head:68px}
@@ -412,9 +412,7 @@ footer :focus-visible,.dark :focus-visible{outline-color:#fff}
 <section class="section about dark" id="about">
   <div class="wrap">
     <div class="up">
-      <h2>현장에서 확인하고,<br>근거로 설명합니다</h2>
-      <p class="lead">안전진단은 시설물을 계속 써도 되는지, 어디를 먼저 고쳐야 하는지 판단하는 일입니다.</p>
-      <h3>일하는 원칙</h3>
+      <h2>일하는 원칙</h2>
       <ul>
         <li><strong>법과 지침에 따라</strong>「시설물의 안전 및 유지관리에 관한 특별법」과 국토교통부 지침이 정한 방법과 절차를 따르고, 법령이 정한 실시범위 안에서 교량·터널의 정밀안전진단과 토목시설물의 안전점검 수행.</li>
         <li><strong>구조물의 특성부터 파악</strong>설계도서와 지난 점검·진단 결과를 살펴 구조 형식과 재료, 놓인 환경을 먼저 파악.</li>
@@ -649,6 +647,16 @@ document.querySelector('.filter').addEventListener('click',e=>{
   });
   found.textContent=f==='전체'?'':'2023~2026년 '+f+' 실적 '+total+'건';
 });
+
+/* 글꼴과 사진이 늦게 떠서 밀린 자리를 바로잡음. 이미 움직였으면 그대로 둠 */
+let moved=/reload|back_forward/.test(performance.getEntriesByType('navigation')[0]?.type);
+for(const k of['wheel','touchstart','pointerdown','keydown'])addEventListener(k,()=>moved=true,{once:true,passive:true});
+function settle(){
+  if(moved||!location.hash)return;
+  const e=document.getElementById(location.hash.slice(1));
+  if(e)e.scrollIntoView({behavior:'instant'});
+}
+addEventListener('load',settle);document.fonts.ready.then(settle);
 </script>
 </body>
 </html>
