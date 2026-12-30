@@ -3,15 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>(주)선익구조안전연구소 | 토목시설물 안전진단·점검</title>
+<title>(주)선익구조안전연구소 | 교량·터널 정밀안전진단, 토목시설물 안전점검</title>
 <meta name="description" content="선익구조안전연구소는 교량과 터널을 비롯한 토목시설물의 상태를 조사하고 평가하는 회사입니다.">
 <meta name="naver-site-verification" content="fa5753a186a68ef8c9dd7a6c2268bb2e918550a1" />
 <link rel="canonical" href="https://sunikeng.co.kr/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://sunikeng.co.kr/">
 <meta property="og:site_name" content="(주)선익구조안전연구소">
-<meta property="og:title" content="(주)선익구조안전연구소 | 토목시설물 안전진단·점검">
+<meta property="og:title" content="(주)선익구조안전연구소 | 교량·터널 정밀안전진단, 토목시설물 안전점검">
 <meta property="og:description" content="선익구조안전연구소는 교량과 터널을 비롯한 토목시설물의 상태를 조사하고 평가하는 회사입니다.">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
 <style>
 @font-face{font-family:Pretendard;font-weight:45 920;src:url(fonts/PretendardVariable.woff2) format("woff2");font-display:swap}
 :root{
@@ -84,6 +87,23 @@ h1 span{display:block;color:var(--leaf)}
 .numbers dd{font-size:clamp(24px,2.6vw,38px);font-weight:850;line-height:1.3;letter-spacing:-.03em}
 .numbers .need{font-weight:800}
 
+/* 인사말 */
+.eye{display:flex;align-items:center;gap:14px;color:var(--green);font-size:17px;font-weight:750}
+.eye::before{content:"";width:34px;height:3px;background:var(--green)}
+.big{margin-top:16px;font-size:clamp(31px,3.9vw,56px)}
+.big b{display:block}
+.greet .row{display:grid;grid-template-columns:minmax(0,420px) 1fr;gap:clamp(32px,5.5vw,84px);align-items:start;margin-top:clamp(36px,4.4vw,64px)}
+.greet .pic{aspect-ratio:4/5;border-radius:22px;overflow:hidden}
+.greet .pic img{object-position:60% 72%}
+.greet .txt{font-size:clamp(17px,1.35vw,19px);line-height:1.9;max-width:38em}
+.greet .txt p+p{margin-top:1.25em}
+.greet .first{color:var(--ink);font-size:clamp(20px,1.6vw,23px);font-weight:700;line-height:1.6;letter-spacing:-.02em}
+.greet .txt .sign{margin-top:2em;padding-top:1.5em;border-top:1px solid var(--line);line-height:1.6}
+.sign b{display:block;color:var(--ink);font-size:1.6em;font-weight:800;letter-spacing:.12em}
+
+.greet .more{margin-top:28px}
+.greet .pic img{object-position:46% 50%}
+
 /* 사업분야 */
 .work{background:var(--pale)}
 .head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:14px 48px;margin-bottom:46px}
@@ -96,25 +116,37 @@ h1 span{display:block;color:var(--leaf)}
 .card p{font-size:16px;line-height:1.62;color:#e6ecf7;margin-top:8px}
 .card:hover img{transform:scale(1.06)}
 
-.tasks{display:grid;grid-template-columns:repeat(3,1fr);margin-top:44px;border-top:3px solid var(--blue)}
-.tasks li{padding:28px 30px 6px 0}
-.tasks li+li{padding-left:30px;border-left:1px solid var(--line)}
+.tasks{display:grid;grid-template-columns:repeat(4,1fr);margin-top:44px;border-top:3px solid var(--blue)}
+.tasks li{padding:28px 26px 6px 0}
+.tasks li+li{padding-left:26px;border-left:1px solid var(--line)}
 .tasks p{margin-top:6px}
 
 /* 회사소개 */
 .about{background:var(--navy);color:#c3cde0}
 .about .wrap{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(40px,7vw,110px);align-items:center}
 .about h2{color:#fff}
-.about .lead{margin:24px 0 34px;max-width:33em}
+.about .lead{margin:24px 0 40px;max-width:33em}
+.about h3{margin-bottom:18px;color:#fff}
 .about li{border-top:1px solid #ffffff21;padding:22px 0 22px 20px;position:relative}
 .about li:last-child{border-bottom:1px solid #ffffff21}
 .about li::before{content:"";position:absolute;left:0;top:26px;height:22px;width:4px;background:var(--leaf)}
 .about li strong{display:block;color:#fff;font-size:19px;font-weight:700}
-.panel{position:relative;border-radius:22px;overflow:hidden;min-height:520px;display:flex;align-items:end}
-.panel img{position:absolute;inset:0}
-.panel dl{position:relative;width:100%;display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:26px}
-.panel dl div{background:#0e1a35eb;border-radius:14px;padding:20px 12px;text-align:center}
-.panel dl div:last-child{grid-column:1/-1}
+.panel{position:relative;align-self:center;border-radius:22px;overflow:hidden;height:620px;display:flex;align-items:end}
+.panel img{position:absolute;inset:0;object-position:12% 50%}
+.tiles{position:relative;width:100%;display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:26px}
+.tile{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;padding:20px 12px;border-radius:14px;background:#0e1a35eb;color:#e6ecf7;font-size:16px;line-height:1.6;text-align:center;text-decoration:none;transition:background .2s}
+.tile b{color:#fff;font-size:17px;font-weight:700}
+.tile em{color:#fff;font-style:normal;font-weight:600;text-decoration:underline;text-underline-offset:4px}
+.tile.on{background:var(--blue)}
+.tile.on:hover{background:var(--blue-deep)}
+.wide{grid-column:1/-1;gap:12px}
+.wide:hover{background:#1b2a4d}
+.all-way{text-decoration:none}
+.all-way::after{content:"";position:absolute;inset:0;border-radius:14px}
+.wide p{position:relative;z-index:1;display:grid;grid-template-columns:1fr 1fr;gap:10px;width:100%}
+.wide p a{padding:11px 8px;border:1px solid #8fa3c8;border-radius:8px;color:#fff;font-weight:700;text-decoration:none}
+.wide p a span{font-weight:500}
+.wide p a:hover{background:#fff;color:var(--ink)}
 .org{grid-column:1/-1;text-align:center;--l:#8fa3c8}
 .org h3{color:#fff;margin-bottom:26px}
 .about .org ul{margin:0;padding:0;list-style:none}
@@ -133,9 +165,6 @@ h1 span{display:block;color:var(--leaf)}
 .teams li:first-child::after{left:calc(50% - 1px)}
 .teams li:last-child::after{right:calc(50% - 1px)}
 .teams p{width:auto;min-width:0}
-.panel dl div:first-child{background:var(--blue)}
-.panel dt{color:#fff;font-weight:700;margin-bottom:6px}
-.panel dd{color:#e6ecf7;font-size:16px;line-height:1.6}
 
 /* 주요실적 */
 .rec{width:100%;border-collapse:collapse;text-align:left;font-size:16px;line-height:1.55}
@@ -196,6 +225,7 @@ figcaption{margin-top:9px;color:var(--ink);font-size:16px;font-weight:600}
 .facts dt{color:#fff;font-weight:700}
 .facts a{text-decoration:none}
 .facts a:hover{text-decoration:underline}
+.facts .map-go{margin-left:6px;color:#fff;font-weight:600;text-decoration:underline;text-underline-offset:4px;white-space:nowrap}
 .ask{background:#fff;color:var(--text);border-radius:22px;padding:clamp(28px,4vw,56px)}
 .ask h3{font-size:clamp(24px,2.2vw,30px);margin-bottom:14px}
 .ask .btn{width:100%;margin:28px 0 20px}
@@ -227,6 +257,9 @@ footer :focus-visible,.dark :focus-visible{outline-color:#fff}
 @media (max-width:1100px){
   .cards{grid-template-columns:1fr 1fr}
   .card{aspect-ratio:4/3.4}
+  .tasks{grid-template-columns:1fr 1fr}
+  .tasks li:nth-child(odd){padding-left:0;border-left:0}
+  .tasks li:nth-child(n+3){margin-top:22px;border-top:1px solid var(--line)}
   .about .wrap,.contact .wrap{grid-template-columns:1fr}
 }
 @media (max-width:940px){
@@ -258,14 +291,14 @@ footer :focus-visible,.dark :focus-visible{outline-color:#fff}
   .card{aspect-ratio:342/250}
   .card div{padding:22px 24px}
   .card h3{font-size:24px}
-  .panel{min-height:430px}.panel dl{padding:16px;gap:10px}
+  .panel{height:470px}.tiles{padding:16px;gap:10px}
   .two>div{padding:28px 24px 18px}
   .shots{grid-template-columns:1fr 1fr;gap:18px 12px}
   .about .org .teams li{padding-inline:4px}
   .teams p{padding:14px 0;font-size:16px;letter-spacing:-.04em;white-space:nowrap}
 
   .tasks{grid-template-columns:1fr;margin-top:32px}
-  .tasks li,.tasks li+li{padding:22px 0;border-left:0}
+  .tasks li,.tasks li+li{margin-top:0;padding:22px 0;border-left:0}
   .tasks li+li{border-top:1px solid var(--line)}
 }
 @media (max-width:900px){
@@ -282,6 +315,17 @@ footer :focus-visible,.dark :focus-visible{outline-color:#fff}
   .all{margin-top:52px}
   .filter button{padding:0 14px}
 }
+@media (max-width:820px){
+  .greet .row{grid-template-columns:1fr}
+  .greet .pic{aspect-ratio:4/3}
+  .greet .pic img{object-position:46% 50%}
+}
+@media (max-width:360px){
+  .top .wrap{gap:8px}
+  .brand{font-size:16px;gap:8px}
+  .logo{width:66px}
+  .brand small{white-space:normal}
+}
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   *,*::before,*::after{animation:none!important;transition:none!important}
@@ -291,7 +335,7 @@ footer :focus-visible,.dark :focus-visible{outline-color:#fff}
 <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="sunik" viewBox="66 74 1066 410"><path d="M373 199H295C288 161 262 144 218 144C172 144 146 166 146 192C146 214 166 226 200 234L290 253C352 267 387 300 387 352C387 377 383 398 375 419C330 418 290 415 248 410C288 405 305 388 305 361C305 336 288 322 252 314L165 294C103 279 70 243 70 190C70 118 128 75 218 75C305 75 368 122 373 199ZM72 354L140 352C144 366 148 377 155 388C125 380 98 369 72 354ZM67 385C140 420 230 442 341 448C315 472 275 483 230 483C150 483 90 447 67 385ZM400 174H451V370C454 392 462 405 478 414L408 418C402 400 400 385 400 365ZM540 174H592V399L526 409C536 398 540 385 540 365ZM427 443C480 441 530 435 579 426C565 455 535 471 500 471C465 471 440 460 427 443ZM615 173H669L753 356L717 367L664 261V383L615 392ZM761 172H808V334L761 352ZM615 417L664 406V464H615ZM727 390L808 361V463H761ZM840 172H890V305L840 325ZM840 350L890 332V463H840ZM920 172H971V263L920 287ZM920 315C975 293 1025 268 1073 234L1031 291L1131 461H1066L998 337L972 362V462H920ZM1060 171H1107L1040 232L1003 247Z"/></symbol></svg>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="sunik" viewBox="66 74 1066 410"><path d="M373 199H295C288 161 262 144 218 144C172 144 146 166 146 192C146 214 166 226 200 234L290 253C352 267 387 300 387 352C387 377 382 399 374 421C330 420 290 417 248 411C288 405 305 388 305 361C305 341 288 328 252 321L165 301C102 286 69 247 69 190C70 118 128 75 218 75C305 75 368 122 373 199ZM72 354L140 352C144 366 148 377 155 388C125 380 98 369 72 354ZM67 385C140 420 230 442 341 448C315 472 275 483 230 483C147 483 87 449 67 385ZM400 174H451V370C454 392 462 405 478 414L408 418C402 400 400 385 400 365ZM540 174H592V399L526 409C536 398 540 385 540 365ZM427 443C480 441 530 435 579 426C565 455 535 471 500 471C465 471 440 460 427 443ZM615 173H669L753 356L717 367L664 261V383L615 392ZM761 172H808V334L761 352ZM615 417L664 406V464H615ZM727 390L808 361V463H761ZM840 172H890V305L840 325ZM840 350L890 332V463H840ZM920 172H971V263L920 287ZM920 315C975 293 1025 268 1073 234L1031 291L1131 461H1066L998 337L972 362V462H920ZM1060 171H1107L1040 232L1003 247Z"/></symbol></svg>
 <a class="skip" href="#main">본문으로 바로가기</a>
 <header class="top">
   <div class="wrap">
@@ -327,21 +371,40 @@ footer :focus-visible,.dark :focus-visible{outline-color:#fff}
   </dl>
 </section>
 
+<section class="section greet" id="greeting">
+  <div class="wrap">
+    <p class="eye up">인사말</p>
+    <h2 class="big up">모두의 안전은 <b>살피는 일에서 시작됩니다</b></h2>
+    <div class="row up">
+      <div class="pic"><img src="images/contact.jpg" alt="바다를 가로지르는 현수교의 주탑과 케이블" loading="lazy"></div>
+      <div class="txt">
+        <p class="first">선익구조안전연구소 홈페이지를 찾아 주신 여러분, 반갑습니다. 대표 손병락입니다.</p>
+        <p>저희 연구소는 2014년에 문을 열었습니다. 「시설물의 안전 및 유지관리에 관한 특별법」에 따라 교량 및 터널 분야 안전진단전문기관으로 등록되어 있으며, 교량·터널의 정밀안전진단과 토목시설물의 안전점검, 구조검토, 내진성능평가를 하고 있습니다.</p>
+        <p>날마다 건너는 다리와 지나는 터널은 늘 그 자리에 있어 당연하게 여겨집니다. 그러나 시간이 지나면 금이 가고 물이 새며 조금씩 달라집니다. 그 변화를 찾아 원인을 밝히고, 알맞은 관리 방법을 찾는 것이 저희가 하는 일입니다.</p>
+        <p>시설물을 맡은 분이 다음 일을 정하실 수 있도록, 조사한 내용과 판단한 이유를 알기 쉽게 설명합니다. 걱정되는 시설물이 있으면 편하게 문의해 주십시오. 감사합니다.</p>
+        <p class="sign">(주)선익구조안전연구소 대표 <b>손병락</b></p>
+        <a class="btn more" href="about.html">회사소개 보기</a>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section class="section work" id="work">
   <div class="wrap">
     <div class="head up"><h2>사업<b>분야</b></h2><p>시설물마다 약해지는 곳이 다릅니다. 종류에 맞춰 살핍니다.</p></div>
     <div class="cards">
-      <article class="card up" tabindex="0"><img src="images/bridge.jpg" alt="바다를 건너는 사장교"><div><h3>교량</h3><p>바닥판, 거더, 받침, 교각의 균열과 부식, 처짐을 조사하고 상태를 평가합니다.</p></div></article>
-      <article class="card up" tabindex="0" style="--i:1"><img src="images/tunnel.jpg" alt="조명이 켜진 도로 터널 입구"><div><h3>터널</h3><p>콘크리트 라이닝의 균열과 누수, 떨어질 위험이 있는 곳을 확인합니다.</p></div></article>
-      <article class="card up" tabindex="0" style="--i:2"><img src="images/slope.jpg" alt="격자 모양 콘크리트로 보강한 비탈면"><div><h3>사면</h3><p>비탈면의 지반과 배수, 보강 시설을 살펴 무너질 위험을 평가합니다.</p></div></article>
-      <article class="card up" tabindex="0" style="--i:0"><img src="images/wall.jpg" style="object-position:30% 50%" alt="도로 옆에 높게 세운 옹벽"><div><h3>옹벽</h3><p>기울어짐과 배부름, 균열, 배수 상태를 조사해 안정성을 확인합니다.</p></div></article>
-      <article class="card up" tabindex="0" style="--i:1"><img src="images/dam.jpg" alt="수문을 열어 물을 내보내는 콘크리트 댐"><div><h3>수리시설</h3><p>댐, 저수지, 수문의 균열과 누수, 침식을 살피는 정밀안전점검을 합니다.</p></div></article>
-      <article class="card up" tabindex="0" style="--i:2"><img src="images/port.jpg" alt="바다로 뻗은 방파제와 항구"><div><h3>항만</h3><p>방파제와 부두의 침하, 파손, 부식을 살피는 정밀안전점검을 합니다.</p></div></article>
+      <article class="card up" tabindex="0"><img src="images/bridge.jpg" alt="바다를 건너는 사장교"><div><h3>교량</h3><p>바닥판, 거더, 받침, 교각의 균열과 부식, 처짐 조사와 상태 평가.</p></div></article>
+      <article class="card up" tabindex="0" style="--i:1"><img src="images/tunnel.jpg" alt="조명이 켜진 도로 터널 입구"><div><h3>터널</h3><p>콘크리트 라이닝의 균열과 누수, 떨어질 위험이 있는 곳 확인.</p></div></article>
+      <article class="card up" tabindex="0" style="--i:2"><img src="images/slope.jpg" alt="격자 모양 콘크리트로 보강한 비탈면"><div><h3>사면</h3><p>비탈면의 지반과 배수, 보강 시설을 살펴 무너질 위험 평가.</p></div></article>
+      <article class="card up" tabindex="0" style="--i:0"><img src="images/wall.jpg" style="object-position:30% 50%" alt="도로 옆에 높게 세운 옹벽"><div><h3>옹벽</h3><p>기울어짐과 배부름, 균열, 배수 상태를 조사해 안정성 확인.</p></div></article>
+      <article class="card up" tabindex="0" style="--i:1"><img src="images/dam.jpg" alt="수문을 열어 물을 내보내는 콘크리트 댐"><div><h3>수리시설</h3><p>댐, 저수지, 수문의 균열과 누수, 침식을 살피는 정밀안전점검.</p></div></article>
+      <article class="card up" tabindex="0" style="--i:2"><img src="images/port.jpg" alt="바다로 뻗은 방파제와 항구"><div><h3>항만</h3><p>방파제와 부두의 침하, 파손, 부식을 살피는 정밀안전점검.</p></div></article>
     </div>
     <ul class="tasks up">
-      <li><h3>정밀안전점검</h3><p>교량, 터널, 사면, 옹벽, 수리시설, 항만의 손상과 결함을 조사하고 상태를 평가합니다.</p></li>
-      <li><h3>구조검토</h3><p>구조물이 받는 힘을 계산해 충분히 견딜 수 있는지 확인합니다.</p></li>
-      <li><h3>내진성능평가</h3><p>지진이 났을 때 구조물이 얼마나 견디는지 평가합니다.</p></li>
+      <li><h3>정밀안전진단</h3><p>교량·터널의 결함과 손상 원인을 조사하고 평가해 보수·보강 방법 제시.</p></li>
+      <li><h3>정밀안전점검</h3><p>교량, 터널, 사면, 옹벽, 수리시설, 항만의 손상과 결함 조사, 상태 평가.</p></li>
+      <li><h3>구조검토</h3><p>구조물이 받는 힘을 계산해 충분히 견딜 수 있는지 확인.</p></li>
+      <li><h3>내진성능평가</h3><p>지진이 났을 때 구조물이 견디는 정도 평가.</p></li>
     </ul>
   </div>
 </section>
@@ -351,19 +414,25 @@ footer :focus-visible,.dark :focus-visible{outline-color:#fff}
     <div class="up">
       <h2>현장에서 확인하고,<br>근거로 설명합니다</h2>
       <p class="lead">안전진단은 시설물을 계속 써도 되는지, 어디를 먼저 고쳐야 하는지 판단하는 일입니다.</p>
+      <h3>일하는 원칙</h3>
       <ul>
-        <li><strong>현장을 먼저 봅니다</strong>균열, 누수, 변형처럼 눈에 보이는 신호부터 확인합니다.</li>
-        <li><strong>근거를 남깁니다</strong>조사한 위치와 결과를 기록해 판단의 이유를 밝힙니다.</li>
-        <li><strong>쉽게 설명합니다</strong>무엇을 먼저 고쳐야 하는지 알기 쉽게 전합니다.</li>
+        <li><strong>법과 지침에 따라</strong>「시설물의 안전 및 유지관리에 관한 특별법」과 국토교통부 지침이 정한 방법과 절차를 따르고, 법령이 정한 실시범위 안에서 교량·터널의 정밀안전진단과 토목시설물의 안전점검 수행.</li>
+        <li><strong>구조물의 특성부터 파악</strong>설계도서와 지난 점검·진단 결과를 살펴 구조 형식과 재료, 놓인 환경을 먼저 파악.</li>
+        <li><strong>결함과 손상의 원인 규명</strong>균열, 누수, 부식을 겉모습만으로 판단하지 않고, 조사하고 측정한 자료로 문제가 생긴 원인을 정확히 규명.</li>
+        <li><strong>구조물의 안정성 평가</strong>현장에서 모은 자료와 설계도서를 바탕으로 구조물이 받는 힘을 계산하는 구조검토를 거쳐 구조적 안정성 평가.</li>
+        <li><strong>유지관리방안 검토</strong>평가 결과를 바탕으로 보수·보강 방법과 먼저 할 일을 정리해, 시설물에 맞는 유지관리방안 검토 및 제시.</li>
       </ul>
     </div>
     <div class="panel up" style="--i:1">
       <img src="images/about.jpg" alt="나무 책상 위의 노란 안전모와 보안경, 장갑">
-      <dl>
-        <div><dt>대표자</dt><dd>손병락</dd></div>
-        <div><dt>회사 연혁</dt><dd>2014년 11월 25일 개업</dd></div>
-        <div><dt>오시는 길</dt><dd>본사 경북 안동시<br>지사 대구 북구</dd></div>
-      </dl>
+      <div class="tiles">
+        <a class="tile on" href="about.html#greeting"><b>대표자</b><span>손병락</span><em>인사말 보기</em></a>
+        <div class="tile"><b>회사 연혁</b><span>2014년 11월 25일 개업</span></div>
+        <div class="tile wide">
+          <a class="all-way" href="about.html#location"><b>오시는 길</b></a>
+          <p><a href="about.html#p-head">본사 <span>경북 안동시</span></a><a href="about.html#p-branch">지사 <span>대구 북구</span></a></p>
+        </div>
+      </div>
     </div>
     <div class="org up">
       <h3>조직도</h3>
@@ -486,7 +555,7 @@ footer :focus-visible,.dark :focus-visible{outline-color:#fff}
     <h2 class="up">보유장비<b>/면허</b></h2>
     <div class="two up">
       <div><h3>보유장비 16종</h3>
-        <div class="shots"><figure><img src="images/eq-rebound.jpg" alt="반발경도 측정기" loading="lazy"><figcaption>반발경도 측정기</figcaption></figure><figure><img src="images/eq-crack.jpg" alt="균열폭 측정기" loading="lazy"><figcaption>균열폭 측정기</figcaption></figure><figure><img src="images/eq-rebar.jpg" alt="철근탐사장비" loading="lazy"><figcaption>철근탐사장비</figcaption></figure><figure><img src="images/eq-ultrasonic.jpg" alt="초음파 측정기" loading="lazy"><figcaption>초음파 측정기</figcaption></figure></div>
+        <div class="shots"><figure><img src="images/eq-rebound.jpg" alt="반발경도 측정기" loading="lazy"><figcaption>반발경도 측정기</figcaption></figure><figure><img src="images/eq-crack.jpg" alt="균열폭 측정기" loading="lazy"><figcaption>균열폭 측정기</figcaption></figure><figure><img src="images/eq-rebar.jpg" alt="철근탐사장비" loading="lazy"><figcaption>철근탐사장비</figcaption></figure><figure><img src="images/eq-ultrasonic.jpg" alt="초음파측정기" loading="lazy"><figcaption>초음파측정기</figcaption></figure></div>
         <ul class="tools">
         <li><span><b>균열폭 측정기</b>콘크리트 균열폭 측정</span><em>1대</em></li>
         <li><span><b>반발경도 측정기</b>콘크리트 반발경도 측정</span><em>1대</em></li>
@@ -521,8 +590,8 @@ footer :focus-visible,.dark :focus-visible{outline-color:#fff}
         <div><dt>팩스</dt><dd>054-842-4581</dd></div>
         <div><dt>이메일</dt><dd><a href="mailto:sunsa1004@naver.com">sunsa1004@naver.com</a></dd></div>
         <div><dt>담당</dt><dd>박태양 이사 <a href="tel:010-4533-2788">010-4533-2788</a></dd></div>
-        <div><dt>본사</dt><dd>경상북도 안동시 북순환로 384-11, 1층(안막동)</dd></div>
-        <div><dt>지사</dt><dd>대구광역시 북구 칠곡중앙대로 180(벽강빌딩) 3층 309호</dd></div>
+        <div><dt>본사</dt><dd>경상북도 안동시 북순환로 384-11, 1층(안막동) <a class="map-go" href="about.html#p-head">지도 보기</a></dd></div>
+        <div><dt>지사</dt><dd>대구광역시 북구 칠곡중앙대로 180(벽강빌딩) 3층 309호 <a class="map-go" href="about.html#p-branch">지도 보기</a></dd></div>
         <div><dt>상담 시간</dt><dd>09:00 - 18:00</dd></div>
       </dl>
     </div>
@@ -548,7 +617,7 @@ footer :focus-visible,.dark :focus-visible{outline-color:#fff}
     <div class="credit">
       <p>사진은 예시이며 당사 현장이 아닙니다.</p>
       <p>사진 출처(일부를 잘라 사용):
-        첫 화면 <a href="https://commons.wikimedia.org/wiki/File:Mokpo_Bridge1.jpg">Glabb</a>, 교량 <a href="https://commons.wikimedia.org/wiki/File:Saecheonnyeon_Cable-stayed_Bridge2.jpg">Glabb</a>, 문의 배경 <a href="https://commons.wikimedia.org/wiki/File:Saecheonnyeon_Suspension_Bridge.jpg">Glabb</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/deed.ko">CC BY-SA 3.0</a> /
+        첫 화면 <a href="https://commons.wikimedia.org/wiki/File:Mokpo_Bridge1.jpg">Glabb</a>, 교량 <a href="https://commons.wikimedia.org/wiki/File:Saecheonnyeon_Cable-stayed_Bridge2.jpg">Glabb</a>, 인사말·문의 배경 <a href="https://commons.wikimedia.org/wiki/File:Saecheonnyeon_Suspension_Bridge.jpg">Glabb</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/deed.ko">CC BY-SA 3.0</a> /
         터널 <a href="https://commons.wikimedia.org/wiki/File:Majotouge_Tunnel_001.JPG">NALA Wiki</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/deed.ko">CC BY-SA 3.0</a> /
         사면 <a href="https://commons.wikimedia.org/wiki/File:%E5%B2%A1%E5%B1%B1%E7%9C%8C%E9%81%93300%E5%8F%B7%E7%B7%9A%E3%81%AE%E6%B3%95%E9%9D%A2.jpg">Misei sen</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.ko">CC BY-SA 4.0</a> /
         옹벽 <a href="https://commons.wikimedia.org/wiki/File:Majyo_Pass.jpg">TR15336300101</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.ko">CC BY-SA 4.0</a> /

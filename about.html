@@ -11,6 +11,9 @@
 <meta property="og:site_name" content="(주)선익구조안전연구소">
 <meta property="og:title" content="회사소개 | (주)선익구조안전연구소">
 <meta property="og:description" content="선익구조안전연구소의 인사말, 아이덴티티, 본사와 지사 오시는 길입니다.">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
 <style>
 @font-face{font-family:Pretendard;font-weight:45 920;src:url(fonts/PretendardVariable.woff2) format("woff2");font-display:swap}
 :root{
@@ -55,18 +58,15 @@ footer .brand,footer .brand small{color:#fff}
 footer .logo{fill:#fff}
 
 
-/* 제목 띠 */
-.title{position:relative;isolation:isolate;background:var(--blue-deep);color:#fff}
-.title>img{position:absolute;inset:0;z-index:-2;object-position:50% 46%}
-.title::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#0b2a5ce0,#0b2a5c80 60%,#0b2a5c33)}
-.title .wrap{padding-block:clamp(72px,8.5vw,124px)}
-h1{color:#fff;font-size:clamp(40px,4.6vw,66px);font-weight:900;line-height:1.24}
-.title p{margin-top:14px;font-size:clamp(17px,1.4vw,20px);font-weight:500}
-.jump{border-bottom:1px solid var(--line)}
+/* 하위 메뉴 */
+html{scroll-padding-top:calc(var(--head) + 61px)}
+.hide{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.jump{position:sticky;top:var(--head);z-index:20;background:#fff;border-block:1px solid var(--line)}
 .jump ul{display:flex;gap:clamp(24px,3.4vw,52px)}
-.jump a{display:block;padding:20px 0;color:var(--ink);font-weight:650;text-decoration:none;white-space:nowrap}
-.jump a:hover{color:var(--blue);box-shadow:inset 0 -3px 0 var(--blue)}
+.jump a{display:flex;align-items:center;height:60px;color:var(--ink);font-weight:650;text-decoration:none;white-space:nowrap}
+.jump a:hover,.jump a[aria-current]{color:var(--blue);box-shadow:inset 0 -3px 0 var(--blue)}
 .nav a[aria-current]:not(.btn){color:var(--blue);box-shadow:inset 0 -3px 0 var(--blue)}
+.greet{padding-top:clamp(40px,4.4vw,64px)}
 
 /* 인사말 */
 .eye{display:flex;align-items:center;gap:14px;color:var(--green);font-size:17px;font-weight:750}
@@ -97,6 +97,17 @@ h1{color:#fff;font-size:clamp(40px,4.6vw,66px);font-weight:900;line-height:1.24}
 .colors b{color:var(--ink);font-size:20px;font-weight:750}
 .colors span{margin-left:10px;font-variant-numeric:tabular-nums}
 .colors p{margin-top:6px}
+.down{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.down li{padding:18px 18px 24px;border-radius:22px;background:#fff}
+.shot{display:grid;place-items:center;height:190px;border:1px solid var(--line);border-radius:14px;background:#fff}
+.shot svg{width:min(240px,70%);aspect-ratio:1066/410;fill:#2e2a78}
+.shot.inv{border-color:#2e2a78;background:#2e2a78}
+.shot.inv svg{fill:#fff}
+.down p{margin:18px 6px 16px}
+.down p b{display:block;color:var(--ink);font-size:19px;font-weight:750}
+.get{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.get .btn{min-height:52px;padding:0 10px;font-size:17px;white-space:nowrap}
+.tip{margin-top:16px;font-size:16px}
 .rules{border-top:3px solid var(--blue)}
 .rules li{display:grid;grid-template-columns:1fr 1.5fr;gap:8px clamp(32px,5vw,72px);padding:28px 0;border-bottom:1px solid var(--line)}
 .rules p{margin:0;max-width:40em}
@@ -176,7 +187,6 @@ footer :focus-visible,.dark :focus-visible{outline-color:#fff}
   .rules li{padding:22px 0}
 }
 @media (max-width:640px){
-  .title::before{background:#0b2a5cb3}
   .ident .lead{margin-bottom:32px}
   .sub{margin-top:56px}
   .colors{gap:14px}
@@ -184,6 +194,9 @@ footer :focus-visible,.dark :focus-visible{outline-color:#fff}
   .colors span{display:block;margin-left:0;font-size:16px}
   .map{border-radius:14px}
   .maps{flex-direction:column}
+  .down{grid-template-columns:1fr}
+  .shot{height:150px}
+  .get .btn{font-size:16px}
   .where{padding:24px 0}
   .tel{padding:4px 20px}
   .tel div{grid-template-columns:5.5em 1fr}
@@ -203,7 +216,7 @@ footer :focus-visible,.dark :focus-visible{outline-color:#fff}
 <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="sunik" viewBox="66 74 1066 410"><path d="M373 199H295C288 161 262 144 218 144C172 144 146 166 146 192C146 214 166 226 200 234L290 253C352 267 387 300 387 352C387 377 383 398 375 419C330 418 290 415 248 410C288 405 305 388 305 361C305 336 288 322 252 314L165 294C103 279 70 243 70 190C70 118 128 75 218 75C305 75 368 122 373 199ZM72 354L140 352C144 366 148 377 155 388C125 380 98 369 72 354ZM67 385C140 420 230 442 341 448C315 472 275 483 230 483C150 483 90 447 67 385ZM400 174H451V370C454 392 462 405 478 414L408 418C402 400 400 385 400 365ZM540 174H592V399L526 409C536 398 540 385 540 365ZM427 443C480 441 530 435 579 426C565 455 535 471 500 471C465 471 440 460 427 443ZM615 173H669L753 356L717 367L664 261V383L615 392ZM761 172H808V334L761 352ZM615 417L664 406V464H615ZM727 390L808 361V463H761ZM840 172H890V305L840 325ZM840 350L890 332V463H840ZM920 172H971V263L920 287ZM920 315C975 293 1025 268 1073 234L1031 291L1131 461H1066L998 337L972 362V462H920ZM1060 171H1107L1040 232L1003 247Z"/></symbol></svg>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="sunik" viewBox="66 74 1066 410"><path d="M373 199H295C288 161 262 144 218 144C172 144 146 166 146 192C146 214 166 226 200 234L290 253C352 267 387 300 387 352C387 377 382 399 374 421C330 420 290 417 248 411C288 405 305 388 305 361C305 341 288 328 252 321L165 301C102 286 69 247 69 190C70 118 128 75 218 75C305 75 368 122 373 199ZM72 354L140 352C144 366 148 377 155 388C125 380 98 369 72 354ZM67 385C140 420 230 442 341 448C315 472 275 483 230 483C147 483 87 449 67 385ZM400 174H451V370C454 392 462 405 478 414L408 418C402 400 400 385 400 365ZM540 174H592V399L526 409C536 398 540 385 540 365ZM427 443C480 441 530 435 579 426C565 455 535 471 500 471C465 471 440 460 427 443ZM615 173H669L753 356L717 367L664 261V383L615 392ZM761 172H808V334L761 352ZM615 417L664 406V464H615ZM727 390L808 361V463H761ZM840 172H890V305L840 325ZM840 350L890 332V463H840ZM920 172H971V263L920 287ZM920 315C975 293 1025 268 1073 234L1031 291L1131 461H1066L998 337L972 362V462H920ZM1060 171H1107L1040 232L1003 247Z"/></symbol></svg>
 <a class="skip" href="#main">본문으로 바로가기</a>
 <header class="top">
   <div class="wrap">
@@ -220,10 +233,7 @@ footer :focus-visible,.dark :focus-visible{outline-color:#fff}
 </header>
 
 <main id="main">
-<section class="title dark">
-  <img src="images/contact.jpg" alt="">
-  <div class="wrap"><h1>회사소개</h1><p>토목시설물의 상태를 조사하고 평가하는 회사입니다.</p></div>
-</section>
+<h1 class="hide">회사소개</h1>
 <nav class="jump" aria-label="회사소개 안에서 이동"><ul class="wrap"><li><a href="#greeting">인사말</a></li><li><a href="#identity">아이덴티티</a></li><li><a href="#location">오시는 길</a></li></ul></nav>
 
 <section class="section greet" id="greeting">
@@ -255,6 +265,12 @@ footer :focus-visible,.dark :focus-visible{outline-color:#fff}
         <li><h3>크게 시작하는 S</h3><p>선익(SUNIK)의 첫 글자이자 안전(Safety)의 첫 글자입니다. 안전을 맨 앞에 둔다는 뜻입니다.</p></li>
       </ul>
     </div>
+    <h3 class="sub up">로고 다운로드</h3>
+    <ul class="down up">
+      <li><div class="shot "><svg aria-hidden="true"><use href="#sunik"/></svg></div><p><b>남보라 로고</b>밝은 바탕에 쓰는 로고</p><div class="get"><a class="btn" href="logo/sunik-logo-navy.png" download="선익_로고_남보라.png" aria-label="남보라 로고 PNG 다운로드">PNG 다운로드</a><a class="btn line" href="logo/sunik-logo-navy.svg" download="선익_로고_남보라.svg" aria-label="남보라 로고 SVG 다운로드">SVG 다운로드</a></div></li>
+      <li><div class="shot inv"><svg aria-hidden="true"><use href="#sunik"/></svg></div><p><b>흰색 로고</b>남보라처럼 어두운 바탕에 쓰는 로고</p><div class="get"><a class="btn" href="logo/sunik-logo-white.png" download="선익_로고_흰색.png" aria-label="흰색 로고 PNG 다운로드">PNG 다운로드</a><a class="btn line" href="logo/sunik-logo-white.svg" download="선익_로고_흰색.svg" aria-label="흰색 로고 SVG 다운로드">SVG 다운로드</a></div></li>
+    </ul>
+    <p class="tip up">PNG는 바탕이 투명한 큰 그림(가로 3198픽셀)입니다. SVG는 크기를 늘려도 깨지지 않아 인쇄물과 간판에 알맞습니다.</p>
     <h3 class="sub up">색상</h3>
     <ul class="colors up">
       <li><i style="--c:#2e2a78"></i><b>남보라</b> <span>#2E2A78</span><p>로고 글자의 색입니다. 신중하게 판단하는 태도를 뜻합니다.</p></li>
@@ -322,7 +338,7 @@ footer :focus-visible,.dark :focus-visible{outline-color:#fff}
     <div class="credit">
       <p>사진은 예시이며 당사 현장이 아닙니다.</p>
       <p>사진 출처(일부를 잘라 사용):
-        인사말 <a href="https://commons.wikimedia.org/wiki/File:Mokpo_Bridge1.jpg">Glabb</a>, 제목 배경 <a href="https://commons.wikimedia.org/wiki/File:Saecheonnyeon_Suspension_Bridge.jpg">Glabb</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/deed.ko">CC BY-SA 3.0</a></p>
+        인사말 <a href="https://commons.wikimedia.org/wiki/File:Mokpo_Bridge1.jpg">Glabb</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/deed.ko">CC BY-SA 3.0</a></p>
     </div>
   </div>
 </footer>
@@ -351,7 +367,23 @@ tabs.forEach((t,i)=>{
     e.preventDefault();pick(tabs[(n+tabs.length)%tabs.length],true);
   });
 });
-pick(tabs[0]);
+/* 주소 끝에 #p-branch 가 있으면 지사를, 없으면 본사를 먼저 보여 줌 */
+function fromHash(){
+  const t=tabs.find(x=>'#'+x.getAttribute('aria-controls')===location.hash);
+  if(t){pick(t);document.getElementById('location').scrollIntoView({behavior:'instant'})}
+}
+pick(tabs[0]);fromHash();
+addEventListener('hashchange',fromHash);
+addEventListener('load',fromHash);
+
+/* 지금 보고 있는 곳을 하위 메뉴에 표시 */
+const jumps=[...document.querySelectorAll('.jump a')],parts=jumps.map(x=>document.querySelector(x.hash));
+function here(){
+  const line=innerHeight*.4;let n=0;
+  parts.forEach((s,i)=>{if(s.getBoundingClientRect().top<line)n=i});
+  jumps.forEach((x,i)=>i===n?x.setAttribute('aria-current','true'):x.removeAttribute('aria-current'));
+}
+addEventListener('scroll',here,{passive:true});addEventListener('resize',here);here();
 </script>
 </body>
 </html>
