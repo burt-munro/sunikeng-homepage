@@ -1,0 +1,357 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>회사소개 | (주)선익구조안전연구소</title>
+<meta name="description" content="선익구조안전연구소의 인사말, 아이덴티티, 본사와 지사 오시는 길입니다.">
+<link rel="canonical" href="https://sunikeng.co.kr/about.html">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://sunikeng.co.kr/about.html">
+<meta property="og:site_name" content="(주)선익구조안전연구소">
+<meta property="og:title" content="회사소개 | (주)선익구조안전연구소">
+<meta property="og:description" content="선익구조안전연구소의 인사말, 아이덴티티, 본사와 지사 오시는 길입니다.">
+<style>
+@font-face{font-family:Pretendard;font-weight:45 920;src:url(fonts/PretendardVariable.woff2) format("woff2");font-display:swap}
+:root{
+  --blue:#1a4aa0; --blue-deep:#143a80; --navy:#0e1a35; --green:#2f8f3a; --leaf:#8fe07f;
+  --pale:#f5f8fd; --line:#dbe3ef; --text:#46546a; --ink:#0f1b35;
+  --gutter:clamp(24px,5.6vw,80px); --head:80px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:var(--head)}
+body{margin:0;font-family:Pretendard,"Malgun Gothic","Apple SD Gothic Neo",sans-serif;font-size:17px;line-height:1.7;color:var(--text);background:#fff;word-break:keep-all;overflow-wrap:break-word}
+h1,h2,h3,p,ul,dl,dd{margin:0;padding:0}
+ul{list-style:none}
+img{display:block;width:100%;height:100%;object-fit:cover}
+h1,h2,h3{color:var(--ink);letter-spacing:-.035em}
+h2{font-size:clamp(32px,3.75vw,54px);font-weight:850;line-height:1.22}
+h2 b{font-weight:inherit;color:var(--blue)}
+h3{font-size:22px;font-weight:750;line-height:1.4}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.wrap{max-width:1440px;margin:0 auto;padding-inline:var(--gutter)}
+.section{padding-block:clamp(76px,9vw,132px)}
+.skip{position:absolute;left:-999px;top:0;background:#fff;color:var(--blue);padding:10px 16px;z-index:40}
+.skip:focus{left:8px;top:8px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:58px;padding:0 38px;border:0;border-radius:6px;background:var(--blue);color:#fff;font-family:inherit;font-size:18px;font-weight:700;line-height:1;text-decoration:none;cursor:pointer;transition:background .2s}
+.btn:hover{background:var(--blue-deep)}
+
+/* 머리글 */
+.top{position:sticky;top:0;z-index:30;background:#fff;box-shadow:0 1px 0 #0f1b3514}
+.top .wrap{height:var(--head);display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand{font-size:23px;font-weight:850;letter-spacing:-.045em;color:var(--ink);text-decoration:none;white-space:nowrap}
+.nav{display:flex;align-items:center;gap:clamp(20px,3vw,46px)}
+.nav a:not(.btn){color:var(--ink);font-weight:600;text-decoration:none;white-space:nowrap;padding:12px 0;box-shadow:inset 0 0 0 var(--blue);transition:box-shadow .2s,color .2s}
+.nav a:not(.btn):hover{color:var(--blue);box-shadow:inset 0 -3px 0 var(--blue)}
+.nav .btn{min-height:46px;padding:0 24px;font-size:17px}
+.burger{display:none}
+
+.brand{display:flex;align-items:center;gap:14px}
+.logo{width:104px;height:40px;flex:none;fill:#2e2a78}
+.brand span{line-height:1.2}
+.brand small{display:block;font-size:12.5px;font-weight:500;letter-spacing:0;margin-top:4px;color:#46546a}
+footer .brand,footer .brand small{color:#fff}
+footer .logo{fill:#fff}
+
+
+/* 제목 띠 */
+.title{position:relative;isolation:isolate;background:var(--blue-deep);color:#fff}
+.title>img{position:absolute;inset:0;z-index:-2;object-position:50% 46%}
+.title::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#0b2a5ce0,#0b2a5c80 60%,#0b2a5c33)}
+.title .wrap{padding-block:clamp(72px,8.5vw,124px)}
+h1{color:#fff;font-size:clamp(40px,4.6vw,66px);font-weight:900;line-height:1.24}
+.title p{margin-top:14px;font-size:clamp(17px,1.4vw,20px);font-weight:500}
+.jump{border-bottom:1px solid var(--line)}
+.jump ul{display:flex;gap:clamp(24px,3.4vw,52px)}
+.jump a{display:block;padding:20px 0;color:var(--ink);font-weight:650;text-decoration:none;white-space:nowrap}
+.jump a:hover{color:var(--blue);box-shadow:inset 0 -3px 0 var(--blue)}
+.nav a[aria-current]:not(.btn){color:var(--blue);box-shadow:inset 0 -3px 0 var(--blue)}
+
+/* 인사말 */
+.eye{display:flex;align-items:center;gap:14px;color:var(--green);font-size:17px;font-weight:750}
+.eye::before{content:"";width:34px;height:3px;background:var(--green)}
+.big{margin-top:16px;font-size:clamp(31px,3.9vw,56px)}
+.big b{display:block}
+.greet .row{display:grid;grid-template-columns:minmax(0,420px) 1fr;gap:clamp(32px,5.5vw,84px);align-items:start;margin-top:clamp(36px,4.4vw,64px)}
+.greet .pic{aspect-ratio:4/5;border-radius:22px;overflow:hidden}
+.greet .pic img{object-position:60% 72%}
+.greet .txt{font-size:clamp(17px,1.35vw,19px);line-height:1.9;max-width:38em}
+.greet .txt p+p{margin-top:1.25em}
+.greet .first{color:var(--ink);font-size:clamp(20px,1.6vw,23px);font-weight:700;line-height:1.6;letter-spacing:-.02em}
+.greet .txt .sign{margin-top:2em;padding-top:1.5em;border-top:1px solid var(--line);line-height:1.6}
+.sign b{display:block;color:var(--ink);font-size:1.6em;font-weight:800;letter-spacing:.12em}
+
+/* 아이덴티티 */
+.ident{background:var(--pale)}
+.ident .lead{margin:16px 0 46px}
+.mark{display:grid;grid-template-columns:1fr 1.15fr;gap:clamp(32px,7vw,110px);align-items:center}
+.sign-board{display:grid;place-items:center;min-height:430px;padding:40px;border-radius:22px;background:#fff}
+.sign-board svg{width:min(400px,86%);aspect-ratio:1066/410;fill:#2e2a78}
+.shape li{padding:24px 0;border-top:1px solid var(--line)}
+.shape li:last-child{border-bottom:1px solid var(--line)}
+.shape p{margin-top:6px}
+.sub{margin:72px 0 22px;font-size:clamp(24px,2.2vw,30px);font-weight:800}
+.colors{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.colors i{display:block;height:150px;margin-bottom:18px;border:1px solid var(--line);border-radius:14px;background:var(--c)}
+.colors b{color:var(--ink);font-size:20px;font-weight:750}
+.colors span{margin-left:10px;font-variant-numeric:tabular-nums}
+.colors p{margin-top:6px}
+.rules{border-top:3px solid var(--blue)}
+.rules li{display:grid;grid-template-columns:1fr 1.5fr;gap:8px clamp(32px,5vw,72px);padding:28px 0;border-bottom:1px solid var(--line)}
+.rules p{margin:0;max-width:40em}
+
+/* 오시는 길 */
+.nw{white-space:nowrap}
+.tabs{display:none}
+.way .body{margin-top:clamp(32px,4vw,56px)}
+.js .tabs{display:grid;grid-template-columns:1fr 1fr;gap:8px;max-width:520px;margin-bottom:16px}
+.tabs button{min-height:58px;border:1px solid #8492a8;border-radius:6px;background:#fff;color:var(--ink);font-family:inherit;font-size:19px;font-weight:700;cursor:pointer}
+.tabs button:hover{border-color:var(--blue);color:var(--blue)}
+.tabs button[aria-selected=true]{background:var(--blue);border-color:var(--blue);color:#fff}
+.place+.place{margin-top:48px}
+.js .place+.place{margin-top:0}
+.map{position:relative;height:clamp(320px,36vw,520px);border:1px solid var(--line);border-radius:22px;overflow:hidden;background:var(--pale)}
+.map img{object-fit:none;object-position:50% 50%}
+.pin{position:absolute;left:50%;top:50%;transform:translate(-50%,calc(-100% - 12px));padding:9px 16px;border-radius:8px;background:#2e2a78;color:#fff;font-size:16px;font-weight:700;line-height:1.4;white-space:nowrap}
+.pin::after{content:"";position:absolute;left:50%;top:100%;margin-left:-9px;border:9px solid transparent;border-top:12px solid #2e2a78;border-bottom:0}
+.osm{position:absolute;right:0;bottom:0;padding:3px 10px;border-radius:8px 0 0;background:#ffffffe6;color:var(--ink);font-size:14px}
+.where{display:grid;grid-template-columns:1fr auto;gap:20px 40px;align-items:center;padding:30px 0}
+.where h3{color:var(--blue);font-size:18px}
+.addr{margin-top:4px;color:var(--ink);font-size:clamp(21px,1.9vw,27px);font-weight:750;line-height:1.45;letter-spacing:-.03em}
+.maps{display:flex;gap:10px}
+.maps .btn{padding:0 22px;font-size:17px;white-space:nowrap}
+.btn.line{background:#fff;color:var(--blue);box-shadow:inset 0 0 0 1.5px var(--blue)}
+.btn.line:hover{background:#e3ecfb}
+.new{margin-left:6px;font-size:15px;font-weight:500}
+.tel{border:1px solid var(--line);border-radius:14px;padding:6px 28px}
+.tel div{display:grid;grid-template-columns:7em 1fr;padding:17px 0}
+.tel div+div{border-top:1px solid var(--line)}
+.tel dt{color:var(--blue);font-weight:700}
+.tel dd{color:var(--ink)}
+.tel a{text-decoration:none}
+.tel a:hover{text-decoration:underline}
+[hidden]{display:none!important}
+
+/* 바닥글 */
+footer{background:var(--blue);color:#dce6f8;padding:54px 0 40px;font-size:16px}
+.foot .brand{margin-bottom:24px}
+.foot p{display:flex;flex-wrap:wrap;gap:4px 28px}
+.foot p+p{margin-top:6px}
+.credit{margin-top:30px;padding-top:22px;border-top:1px solid #ffffff3d;font-size:14px;line-height:1.75}
+.credit p+p{margin-top:4px}
+.credit a{text-underline-offset:3px}
+footer :focus-visible,.dark :focus-visible{outline-color:#fff}
+
+/* 스크롤하면 한 번 떠오름 */
+.js .up{opacity:0;transform:translateY(36px);transition:opacity .8s,transform .8s cubic-bezier(.2,.7,.2,1);transition-delay:calc(var(--i,0)*.1s)}
+.js .up.in{opacity:1;transform:none}
+
+@media (max-width:940px){
+  :root{--head:68px}
+  .brand{font-size:18px;gap:10px}
+  .logo{width:78px;height:30px}
+  .top .brand small{display:none}
+  .burger{display:grid;place-items:center;width:48px;height:48px;margin-right:-10px;border:0;background:none;color:var(--ink);cursor:pointer}
+  .burger i,.burger i::before,.burger i::after{display:block;width:26px;height:2.5px;background:currentColor;transition:transform .25s}
+  .burger i{position:relative}
+  .burger i::before,.burger i::after{content:"";position:absolute;left:0}
+  .burger i::before{top:-8px}.burger i::after{top:8px}
+  .burger[aria-expanded=true] i{background:none}
+  .burger[aria-expanded=true] i::before{transform:translateY(8px) rotate(45deg);background:var(--ink)}
+  .burger[aria-expanded=true] i::after{transform:translateY(-8px) rotate(-45deg);background:var(--ink)}
+  .nav{display:none;position:absolute;top:var(--head);left:0;right:0;background:#fff;flex-direction:column;align-items:stretch;gap:0;padding:4px var(--gutter) 26px;box-shadow:0 18px 26px #0f1b3529}
+  .nav.open{display:flex}
+  .nav a:not(.btn){font-size:18px;padding:15px 0;border-bottom:1px solid var(--line)}
+  .nav .btn{margin-top:20px;min-height:54px}
+}
+@media (max-width:1100px){
+  .where{grid-template-columns:1fr}
+}
+@media (max-width:820px){
+  .greet .row,.mark,.rules li{grid-template-columns:1fr}
+  .greet .pic{aspect-ratio:4/3}
+  .greet .pic img{object-position:50% 68%}
+  .sign-board{min-height:240px}
+  .rules li{padding:22px 0}
+}
+@media (max-width:640px){
+  .title::before{background:#0b2a5cb3}
+  .ident .lead{margin-bottom:32px}
+  .sub{margin-top:56px}
+  .colors{gap:14px}
+  .colors i{height:104px}
+  .colors span{display:block;margin-left:0;font-size:16px}
+  .map{border-radius:14px}
+  .maps{flex-direction:column}
+  .where{padding:24px 0}
+  .tel{padding:4px 20px}
+  .tel div{grid-template-columns:5.5em 1fr}
+}
+@media (max-width:360px){
+  .top .wrap{gap:8px}
+  .brand{font-size:16px;gap:8px}
+  .logo{width:66px}
+  .brand small{white-space:normal}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .js .up{opacity:1;transform:none}
+}
+</style>
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="sunik" viewBox="66 74 1066 410"><path d="M373 199H295C288 161 262 144 218 144C172 144 146 166 146 192C146 214 166 226 200 234L290 253C352 267 387 300 387 352C387 377 383 398 375 419C330 418 290 415 248 410C288 405 305 388 305 361C305 336 288 322 252 314L165 294C103 279 70 243 70 190C70 118 128 75 218 75C305 75 368 122 373 199ZM72 354L140 352C144 366 148 377 155 388C125 380 98 369 72 354ZM67 385C140 420 230 442 341 448C315 472 275 483 230 483C150 483 90 447 67 385ZM400 174H451V370C454 392 462 405 478 414L408 418C402 400 400 385 400 365ZM540 174H592V399L526 409C536 398 540 385 540 365ZM427 443C480 441 530 435 579 426C565 455 535 471 500 471C465 471 440 460 427 443ZM615 173H669L753 356L717 367L664 261V383L615 392ZM761 172H808V334L761 352ZM615 417L664 406V464H615ZM727 390L808 361V463H761ZM840 172H890V305L840 325ZM840 350L890 332V463H840ZM920 172H971V263L920 287ZM920 315C975 293 1025 268 1073 234L1031 291L1131 461H1066L998 337L972 362V462H920ZM1060 171H1107L1040 232L1003 247Z"/></symbol></svg>
+<a class="skip" href="#main">본문으로 바로가기</a>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="SUNIK (주)선익구조안전연구소"><svg class="logo" aria-hidden="true"><use href="#sunik"/></svg><span>(주)선익구조안전연구소<small lang="en">Safety Diagnosis of Public Structures</small></span></a>
+    <button class="burger" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="nav"><i></i></button>
+    <nav class="nav" id="nav" aria-label="주 메뉴">
+      <a href="about.html" aria-current="page">회사소개</a>
+      <a href="index.html#work">사업분야</a>
+      <a href="index.html#record">주요실적</a>
+      <a href="index.html#gear">보유장비/면허</a>
+      <a class="btn" href="index.html#contact">문의하기</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<section class="title dark">
+  <img src="images/contact.jpg" alt="">
+  <div class="wrap"><h1>회사소개</h1><p>토목시설물의 상태를 조사하고 평가하는 회사입니다.</p></div>
+</section>
+<nav class="jump" aria-label="회사소개 안에서 이동"><ul class="wrap"><li><a href="#greeting">인사말</a></li><li><a href="#identity">아이덴티티</a></li><li><a href="#location">오시는 길</a></li></ul></nav>
+
+<section class="section greet" id="greeting">
+  <div class="wrap">
+    <p class="eye up">인사말</p>
+    <h2 class="big up">모두의 안전은 <b>살피는 일에서 시작됩니다</b></h2>
+    <div class="row up">
+      <div class="pic"><img src="images/hero-mobile.jpg" alt="바다 위에 높이 선 사장교의 주탑과 케이블"></div>
+      <div class="txt">
+        <p class="first">선익구조안전연구소 홈페이지를 찾아 주신 여러분, 반갑습니다. 대표 손병락입니다.</p>
+        <p>저희 연구소는 2014년에 문을 열었습니다. 「시설물의 안전 및 유지관리에 관한 특별법」에 따라 교량 및 터널 분야 안전진단전문기관으로 등록되어 있으며, 교량·터널의 정밀안전진단과 토목시설물의 안전점검, 구조검토, 내진성능평가를 하고 있습니다.</p>
+        <p>날마다 건너는 다리와 지나는 터널은 늘 그 자리에 있어 당연하게 여겨집니다. 그러나 시간이 지나면 금이 가고 물이 새며 조금씩 달라집니다. 그 변화를 찾아 원인을 밝히고, 알맞은 관리 방법을 찾는 것이 저희가 하는 일입니다.</p>
+        <p>시설물을 맡은 분이 다음 일을 정하실 수 있도록, 조사한 내용과 판단한 이유를 알기 쉽게 설명합니다. 걱정되는 시설물이 있으면 편하게 문의해 주십시오. 감사합니다.</p>
+        <p class="sign">(주)선익구조안전연구소 대표 <b>손병락</b></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section ident" id="identity">
+  <div class="wrap">
+    <h2 class="up">아이덴티티</h2>
+    <p class="lead up">SUNIK 로고의 모양과 색으로 저희가 일하는 태도를 설명합니다.</p>
+    <div class="mark up">
+      <div class="sign-board"><svg role="img" aria-label="SUNIK 로고"><use href="#sunik"/></svg></div>
+      <ul class="shape">
+        <li><h3>곧게 선 굵은 글자</h3><p>제자리에 단단히 서 있는 구조물을 나타냅니다.</p></li>
+        <li><h3>글자를 가로지르는 곡선</h3><p>왼쪽 아래에서 오른쪽 위로 다섯 글자를 지나는 선은 다리의 곡선을 닮았습니다. 시설물을 한쪽 끝에서 다른 쪽 끝까지 살피는 눈길을 뜻합니다.</p></li>
+        <li><h3>크게 시작하는 S</h3><p>선익(SUNIK)의 첫 글자이자 안전(Safety)의 첫 글자입니다. 안전을 맨 앞에 둔다는 뜻입니다.</p></li>
+      </ul>
+    </div>
+    <h3 class="sub up">색상</h3>
+    <ul class="colors up">
+      <li><i style="--c:#2e2a78"></i><b>남보라</b> <span>#2E2A78</span><p>로고 글자의 색입니다. 신중하게 판단하는 태도를 뜻합니다.</p></li>
+      <li><i style="--c:#fff"></i><b>흰색</b> <span>#FFFFFF</span><p>로고를 가로지르는 곡선의 색입니다. 본 그대로 기록하는 정직함을 뜻합니다.</p></li>
+    </ul>
+    <h3 class="sub up">일하는 원칙</h3>
+    <ul class="rules up">
+      <li><h3>법과 지침에 따라</h3><p>「시설물의 안전 및 유지관리에 관한 특별법」과 국토교통부 지침이 정한 방법과 절차를 따르고, 법령이 정한 실시범위 안에서 교량·터널의 정밀안전진단과 토목시설물의 안전점검 수행.</p></li>
+      <li><h3>구조물의 특성부터 파악</h3><p>설계도서와 지난 점검·진단 결과를 살펴 구조 형식과 재료, 놓인 환경을 먼저 파악.</p></li>
+      <li><h3>결함과 손상의 원인 규명</h3><p>균열, 누수, 부식을 겉모습만으로 판단하지 않고, 조사하고 측정한 자료로 문제가 생긴 원인을 정확히 규명.</p></li>
+      <li><h3>구조물의 안정성 평가</h3><p>현장에서 모은 자료와 설계도서를 바탕으로 구조물이 받는 힘을 계산하는 구조검토를 거쳐 구조적 안정성 평가.</p></li>
+      <li><h3>유지관리방안 검토</h3><p>평가 결과를 바탕으로 보수·보강 방법과 먼저 할 일을 정리해, 시설물에 맞는 유지관리방안 검토 및 제시.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="section way" id="location">
+  <div class="wrap">
+    <p class="eye up">오시는 길</p>
+    <h2 class="big up">본사는 안동에, <b>지사는 대구에 있습니다</b></h2>
+    <div class="body up">
+      <div class="tabs" role="tablist" aria-label="본사와 지사 고르기">
+        <button type="button" role="tab" id="t-head" aria-controls="p-head" aria-selected="true">본사</button>
+        <button type="button" role="tab" id="t-branch" aria-controls="p-branch" aria-selected="false" tabindex="-1">지사</button>
+      </div>
+      <div class="place" role="tabpanel" id="p-head" aria-labelledby="t-head" tabindex="0">
+        <div class="map"><img src="images/map-head.png" alt="북순환로 북쪽에 있는 본사 위치 지도"><span class="pin">선익구조안전연구소 본사</span><a class="osm" href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap 기여자</a></div>
+        <div class="where">
+          <div><h3>본사 주소</h3><p class="addr">경상북도 안동시 북순환로 <span class="nw">384-11,</span> 1층(안막동)</p></div>
+          <div class="maps">
+            <a class="btn" href="https://map.naver.com/p/search/%EA%B2%BD%EC%83%81%EB%B6%81%EB%8F%84%20%EC%95%88%EB%8F%99%EC%8B%9C%20%EB%B6%81%EC%88%9C%ED%99%98%EB%A1%9C%20384-11" target="_blank" rel="noopener">네이버 지도에서 보기<span class="new">(새 창)</span></a>
+            <a class="btn line" href="https://map.kakao.com/link/search/%EA%B2%BD%EC%83%81%EB%B6%81%EB%8F%84%20%EC%95%88%EB%8F%99%EC%8B%9C%20%EB%B6%81%EC%88%9C%ED%99%98%EB%A1%9C%20384-11" target="_blank" rel="noopener">카카오맵에서 보기<span class="new">(새 창)</span></a>
+          </div>
+        </div>
+      </div>
+      <div class="place" role="tabpanel" id="p-branch" aria-labelledby="t-branch" tabindex="0">
+        <div class="map"><img src="images/map-branch.png" alt="칠곡중앙대로 동쪽, 대구병원네거리 남쪽에 있는 지사 위치 지도"><span class="pin">선익구조안전연구소 지사</span><a class="osm" href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap 기여자</a></div>
+        <div class="where">
+          <div><h3>지사 주소</h3><p class="addr">대구광역시 북구 칠곡중앙대로 180(벽강빌딩) 3층 309호</p></div>
+          <div class="maps">
+            <a class="btn" href="https://map.naver.com/p/search/%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC%20%EC%B9%A0%EA%B3%A1%EC%A4%91%EC%95%99%EB%8C%80%EB%A1%9C%20180" target="_blank" rel="noopener">네이버 지도에서 보기<span class="new">(새 창)</span></a>
+            <a class="btn line" href="https://map.kakao.com/link/search/%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC%20%EC%B9%A0%EA%B3%A1%EC%A4%91%EC%95%99%EB%8C%80%EB%A1%9C%20180" target="_blank" rel="noopener">카카오맵에서 보기<span class="new">(새 창)</span></a>
+          </div>
+        </div>
+      </div>
+      <dl class="tel">
+        <div><dt>전화</dt><dd><a href="tel:054-843-4580">054-843-4580</a></dd></div>
+        <div><dt>팩스</dt><dd>054-842-4581</dd></div>
+        <div><dt>이메일</dt><dd><a href="mailto:sunsa1004@naver.com">sunsa1004@naver.com</a></dd></div>
+        <div><dt>상담 시간</dt><dd>09:00 - 18:00</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="dark">
+  <div class="wrap">
+    <div class="foot"><div class="brand"><svg class="logo" aria-hidden="true"><use href="#sunik"/></svg><span>(주)선익구조안전연구소<small lang="en">Safety Diagnosis of Public Structures</small></span></div>
+      <p><span>대표자 손병락</span><span>사업자등록번호 508-81-39589</span></p>
+      <p><span>본사 경상북도 안동시 북순환로 384-11, 1층(안막동)</span><span>지사 대구광역시 북구 칠곡중앙대로 180(벽강빌딩) 3층 309호</span></p>
+      <p><span>전화 054-843-4580</span><span>팩스 054-842-4581</span><span>이메일 sunsa1004@naver.com</span></p>
+      <p><a class="policy" href="privacy.html">개인정보 처리방침</a></p>
+    </div>
+    <div class="credit">
+      <p>사진은 예시이며 당사 현장이 아닙니다.</p>
+      <p>사진 출처(일부를 잘라 사용):
+        인사말 <a href="https://commons.wikimedia.org/wiki/File:Mokpo_Bridge1.jpg">Glabb</a>, 제목 배경 <a href="https://commons.wikimedia.org/wiki/File:Saecheonnyeon_Suspension_Bridge.jpg">Glabb</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/deed.ko">CC BY-SA 3.0</a></p>
+    </div>
+  </div>
+</footer>
+
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.up').forEach(e=>io.observe(e));
+
+const burger=document.querySelector('.burger'),nav=document.getElementById('nav');
+function menu(open){nav.classList.toggle('open',open);burger.setAttribute('aria-expanded',open);burger.setAttribute('aria-label',open?'메뉴 닫기':'메뉴 열기')}
+burger.addEventListener('click',()=>menu(!nav.classList.contains('open')));
+nav.addEventListener('click',e=>{if(e.target.closest('a'))menu(false)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('open')){menu(false);burger.focus()}});
+
+/* 본사, 지사 전환 (화살표 키, Home, End 지원) */
+const tabs=[...document.querySelectorAll('[role=tab]')];
+function pick(t,focus){
+  tabs.forEach(x=>{const on=x===t;x.setAttribute('aria-selected',on);x.tabIndex=on?0:-1;document.getElementById(x.getAttribute('aria-controls')).hidden=!on});
+  if(focus)t.focus();
+}
+tabs.forEach((t,i)=>{
+  t.addEventListener('click',()=>pick(t));
+  t.addEventListener('keydown',e=>{
+    const n={ArrowRight:i+1,ArrowLeft:i-1,Home:0,End:tabs.length-1}[e.key];
+    if(n===undefined)return;
+    e.preventDefault();pick(tabs[(n+tabs.length)%tabs.length],true);
+  });
+});
+pick(tabs[0]);
+</script>
+</body>
+</html>
